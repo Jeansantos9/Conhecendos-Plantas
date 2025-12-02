@@ -1,0 +1,7 @@
+{
+  "name": "Botanico AI",
+  "description": "Identifique plantas instantaneamente e receba guias de cuidados completos usando inteligência artificial.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
